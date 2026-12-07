@@ -1,0 +1,8 @@
+site_name: AI Coding Agent Checklists
+site_description: Short, practical checklists for working with AI coding agents (Claude, ChatGPT/Codex, Gemini, Copilot, Cursor, Grok or a local model).
+nav:
+  - Home: index.md
+  - Before you hand over a task: task-checklist.md
+  - Reading an AI-written diff: reading-diffs.md
+  - Asking for UI changes: ui-changes.md
+  - When a local model is enough: local-models.md
